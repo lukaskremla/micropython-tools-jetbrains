@@ -500,7 +500,7 @@ mpy-cross 1.26.1 can handle) might not compile at all with mpy-cross 1.23.0.
 
 This plugin solves this issue by internally using the latest available mpy-cross binary for a given version. So if you
 select -compat 1.23.0, 1.24.0 etc. it will default to the latest available mpy-cross binary for this version (at the
-time of writing this documentation it is 1.26.1) meaning you get the latest available mpy-cross optimizations and bug
+time of writing this documentation it is 1.29.0) meaning you get the latest available mpy-cross optimizations and bug
 fixes.
 
 NOTE: This should not affect backwards compatibility (bytecode from mpy-cross 1.26.1 should be perfectly compatible with
@@ -514,10 +514,9 @@ Below is the mapping of Bytecode version to the mpy-cross binary version used by
 
 | Bytecode Version | Binary Version   |
 |------------------|------------------|
-| 6.3 (≥ 1.26)     | mpy-cross 1.27.0 |
+| 6.3 (≥ 1.23)     | mpy-cross 1.29.0 |
 | 6.2 (≥ 1.22)     | mpy-cross 1.22.2 |
 | 6.1 (≥ 1.20)     | mpy-cross 1.21.0 |
-| 6.0 (≥ 1.19)     | mpy-cross 1.19.1 |
 
 ### .mpy File Analyzer
 
