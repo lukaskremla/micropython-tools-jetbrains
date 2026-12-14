@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "timestamp": "2026-12-06T06:48:15.018518",
+  "timestamp": "2026-12-14T09:34:02.702178",
   "supportedPorts": [
     "esp32",
     "esp8266",
@@ -56,10 +56,10 @@
           "-20210202-v1.14.bin",
           "-20200902-v1.13.bin",
           "-20191220-v1.12.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "ESP32 D2WD": [
           "-D2WD-20260824-v1.29.0.bin",
@@ -78,10 +78,10 @@
           "-D2WD-20230426-v1.20.0.bin",
           "-D2WD-20220618-v1.19.1.bin",
           "-D2WD-20220117-v1.18.bin",
-          "-D2WD-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-D2WD-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-D2WD-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-D2WD-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-D2WD-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-D2WD-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-D2WD-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-D2WD-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "ESP32 Unicore": [
           "-UNICORE-20260824-v1.29.0.bin",
@@ -98,10 +98,10 @@
           "-UNICORE-20231227-v1.22.0.bin",
           "-UNICORE-20231005-v1.21.0.bin",
           "-UNICORE-20230426-v1.20.0.bin",
-          "-UNICORE-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-UNICORE-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-UNICORE-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-UNICORE-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-UNICORE-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-UNICORE-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-UNICORE-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-UNICORE-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "Support for OTA": [
           "-OTA-20260824-v1.29.0.bin",
@@ -120,10 +120,10 @@
           "-OTA-20230426-v1.20.0.bin",
           "-OTA-20220618-v1.19.1.bin",
           "-OTA-20220117-v1.18.bin",
-          "-OTA-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-OTA-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-OTA-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-OTA-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-OTA-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-OTA-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-OTA-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-OTA-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "Support for SPIRAM / WROVER": [
           "-SPIRAM-20260824-v1.29.0.bin",
@@ -148,10 +148,10 @@
           "-SPIRAM-20210202-v1.14.bin",
           "-SPIRAM-20200902-v1.13.bin",
           "-SPIRAM-20191220-v1.12.bin",
-          "-SPIRAM-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-SPIRAM-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-SPIRAM-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-SPIRAM-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-SPIRAM-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-SPIRAM-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-SPIRAM-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-SPIRAM-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -178,10 +178,10 @@
           "-20231005-v1.21.0.bin",
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -209,10 +209,10 @@
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -232,10 +232,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -261,10 +261,10 @@
           "-20231227-v1.22.0.bin",
           "-20231005-v1.21.0.bin",
           "-20230426-v1.20.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -293,10 +293,10 @@
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
           "-20210902-v1.17.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -311,10 +311,10 @@
           "-20260824-v1.29.0.bin",
           "-20260406-v1.28.0.bin",
           "-20251209-v1.27.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -331,10 +331,10 @@
           "-20251209-v1.27.0.bin",
           "-20250911-v1.26.1.bin",
           "-20250809-v1.26.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -368,10 +368,10 @@
           "-idf4-20210202-v1.14.bin",
           "-idf4-20200902-v1.13.bin",
           "-idf4-20200316-v1.12.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -388,19 +388,19 @@
           "-20251209-v1.27.0.bin",
           "-20250911-v1.26.1.bin",
           "-20250809-v1.26.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "2MiB flash": [
           "-FLASH_2M-20260824-v1.29.0.bin",
           "-FLASH_2M-20260406-v1.28.0.bin",
           "-FLASH_2M-20251209-v1.27.0.bin",
-          "-FLASH_2M-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-FLASH_2M-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-FLASH_2M-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-FLASH_2M-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-FLASH_2M-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-FLASH_2M-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-FLASH_2M-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-FLASH_2M-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -429,10 +429,10 @@
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
           "-20210902-v1.17.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -449,10 +449,10 @@
           "-20251209-v1.27.0.bin",
           "-20250911-v1.26.1.bin",
           "-20250809-v1.26.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -465,10 +465,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -495,10 +495,10 @@
           "-20231005-v1.21.0.bin",
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -513,10 +513,10 @@
           "-20260824-v1.29.0.bin",
           "-20260406-v1.28.0.bin",
           "-20251209-v1.27.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -529,10 +529,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -546,10 +546,10 @@
         "Standard": [
           "-20260824-v1.29.0.bin",
           "-20260406-v1.28.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -569,10 +569,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -592,10 +592,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -609,10 +609,10 @@
         "Standard": [
           "-20260824-v1.29.0.bin",
           "-20260406-v1.28.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -627,10 +627,10 @@
           "-20260824-v1.29.0.bin",
           "-20260406-v1.28.0.bin",
           "-20251209-v1.27.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -650,10 +650,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -666,10 +666,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -682,10 +682,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -700,49 +700,49 @@
           "-20260824-v1.29.0.bin",
           "-20260406-v1.28.0.bin",
           "-20251209-v1.27.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "0.x and 1.x chip revisions with external C6 WiFi/BLE": [
           "-PRE_REV3_C6_WIFI-20260824-v1.29.0.bin",
-          "-PRE_REV3_C6_WIFI-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-PRE_REV3_C6_WIFI-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-PRE_REV3_C6_WIFI-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-PRE_REV3_C6_WIFI-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-PRE_REV3_C6_WIFI-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-PRE_REV3_C6_WIFI-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-PRE_REV3_C6_WIFI-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-PRE_REV3_C6_WIFI-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "Support for external C6 WiFi/BLE": [
           "-C6_WIFI-20260824-v1.29.0.bin",
           "-C6_WIFI-20260406-v1.28.0.bin",
           "-C6_WIFI-20251209-v1.27.0.bin",
-          "-C6_WIFI-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-C6_WIFI-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-C6_WIFI-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-C6_WIFI-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-C6_WIFI-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-C6_WIFI-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-C6_WIFI-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-C6_WIFI-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "Support for external C5 WiFi/BLE": [
           "-C5_WIFI-20260824-v1.29.0.bin",
           "-C5_WIFI-20260406-v1.28.0.bin",
           "-C5_WIFI-20251209-v1.27.0.bin",
-          "-C5_WIFI-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-C5_WIFI-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-C5_WIFI-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-C5_WIFI-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-C5_WIFI-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-C5_WIFI-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-C5_WIFI-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-C5_WIFI-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "Boards with early 0.x and 1.x chip revisions": [
           "-PRE_REV3-20260824-v1.29.0.bin",
-          "-PRE_REV3-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-PRE_REV3-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-PRE_REV3-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-PRE_REV3-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-PRE_REV3-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-PRE_REV3-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-PRE_REV3-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-PRE_REV3-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "0.x and 1.x chip revisions with external C5 WiFi/BLE": [
           "-PRE_REV3_C5_WIFI-20260824-v1.29.0.bin",
-          "-PRE_REV3_C5_WIFI-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-PRE_REV3_C5_WIFI-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-PRE_REV3_C5_WIFI-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-PRE_REV3_C5_WIFI-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-PRE_REV3_C5_WIFI-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-PRE_REV3_C5_WIFI-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-PRE_REV3_C5_WIFI-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-PRE_REV3_C5_WIFI-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -754,7 +754,10 @@
       "mcu": "esp32p4",
       "firmwareNameToLinkParts": {
         "Standard": [
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -782,10 +785,10 @@
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -814,10 +817,10 @@
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
           "-20210902-v1.17.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -845,10 +848,10 @@
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -877,10 +880,10 @@
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
           "-20210902-v1.17.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -908,10 +911,10 @@
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -939,10 +942,10 @@
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -970,10 +973,10 @@
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
           "-20220117-v1.18.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "Support for Octal-SPIRAM": [
           "-SPIRAM_OCT-20260824-v1.29.0.bin",
@@ -990,10 +993,10 @@
           "-SPIRAM_OCT-20231227-v1.22.0.bin",
           "-SPIRAM_OCT-20231005-v1.21.0.bin",
           "-SPIRAM_OCT-20230426-v1.20.0.bin",
-          "-SPIRAM_OCT-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-SPIRAM_OCT-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-SPIRAM_OCT-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-SPIRAM_OCT-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-SPIRAM_OCT-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-SPIRAM_OCT-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-SPIRAM_OCT-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-SPIRAM_OCT-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "4MiB flash": [
           "-FLASH_4M-20250415-v1.25.0.bin",
@@ -1024,10 +1027,10 @@
           "-20240105-v1.22.1.bin",
           "-20231227-v1.22.0.bin",
           "-20231005-v1.21.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1040,10 +1043,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1063,10 +1066,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1079,10 +1082,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1109,10 +1112,10 @@
           "-20231005-v1.21.0.bin",
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1132,10 +1135,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1160,10 +1163,10 @@
           "-20240105-v1.22.1.bin",
           "-20231227-v1.22.0.bin",
           "-20231005-v1.21.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1183,10 +1186,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1213,10 +1216,10 @@
           "-20231005-v1.21.0.bin",
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1236,10 +1239,10 @@
           "-20250415-v1.25.0.bin",
           "-20241129-v1.24.1.bin",
           "-20241025-v1.24.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1266,10 +1269,10 @@
           "-20231005-v1.21.0.bin",
           "-20230426-v1.20.0.bin",
           "-20220618-v1.19.1.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1293,10 +1296,10 @@
           "-20240222-v1.22.2.bin",
           "-20240105-v1.22.1.bin",
           "-20231227-v1.22.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1309,10 +1312,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ]
       }
     },
@@ -1354,10 +1357,10 @@
           "-20170612-v1.9.1.bin",
           "-20170526-v1.9.bin",
           "-20170108-v1.8.7.bin",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "1MiB flash": [
           "-FLASH_1M-20260824-v1.29.0.bin",
@@ -1381,10 +1384,10 @@
           "-FLASH_1M-20210418-v1.15.bin",
           "-FLASH_1M-20210202-v1.14.bin",
           "-FLASH_1M-20200902-v1.13.bin",
-          "-FLASH_1M-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-FLASH_1M-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-FLASH_1M-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-FLASH_1M-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-FLASH_1M-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-FLASH_1M-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-FLASH_1M-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-FLASH_1M-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "2MiB flash with ROMFS": [
           "-FLASH_2M_ROMFS-20260824-v1.29.0.bin",
@@ -1393,10 +1396,10 @@
           "-FLASH_2M_ROMFS-20250911-v1.26.1.bin",
           "-FLASH_2M_ROMFS-20250809-v1.26.0.bin",
           "-FLASH_2M_ROMFS-20250415-v1.25.0.bin",
-          "-FLASH_2M_ROMFS-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-FLASH_2M_ROMFS-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-FLASH_2M_ROMFS-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-FLASH_2M_ROMFS-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-FLASH_2M_ROMFS-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-FLASH_2M_ROMFS-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-FLASH_2M_ROMFS-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-FLASH_2M_ROMFS-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "512kiB flash": [
           "-FLASH_512K-20260824-v1.29.0.bin",
@@ -1429,10 +1432,10 @@
           "-FLASH_512K-20170611-v1.9.1.bin",
           "-FLASH_512K-20170526-v1.9.bin",
           "-FLASH_512K-20170108-v1.8.7.bin",
-          "-FLASH_512K-20261204-v1.30.0-preview.376.gcb9c46b274.bin",
-          "-FLASH_512K-20261203-v1.30.0-preview.365.ga6c05fd7c9.bin",
-          "-FLASH_512K-20261126-v1.30.0-preview.334.g6991212019.bin",
-          "-FLASH_512K-20261124-v1.30.0-preview.319.g32984f052c.bin"
+          "-FLASH_512K-20261212-v1.30.0-preview.477.g52a96d352d.bin",
+          "-FLASH_512K-20261209-v1.30.0-preview.439.gf232c211f7.bin",
+          "-FLASH_512K-20261209-v1.30.0-preview.395.gced2dfa37c.bin",
+          "-FLASH_512K-20261208-v1.30.0-preview.390.g3a103aeee5.bin"
         ],
         "OTA compatible": [
           "-OTA-20251209-v1.27.0.bin",
@@ -1493,10 +1496,10 @@
           "-20210618-v1.16.uf2",
           "-20210418-v1.15.uf2",
           "-20210202-v1.14.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1522,10 +1525,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1553,10 +1556,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1584,10 +1587,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1615,10 +1618,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1646,10 +1649,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1663,10 +1666,10 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1684,10 +1687,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1715,10 +1718,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1738,10 +1741,10 @@
           "-20250415-v1.25.0.uf2",
           "-20241129-v1.24.1.uf2",
           "-20241025-v1.24.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "16 MiB Flash": [
           "-FLASH_16M-20260824-v1.29.0.uf2",
@@ -1752,10 +1755,10 @@
           "-FLASH_16M-20250415-v1.25.0.uf2",
           "-FLASH_16M-20241129-v1.24.1.uf2",
           "-FLASH_16M-20241025-v1.24.0.uf2",
-          "-FLASH_16M-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-FLASH_16M-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-FLASH_16M-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-FLASH_16M-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-FLASH_16M-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-FLASH_16M-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-FLASH_16M-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-FLASH_16M-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1783,10 +1786,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "8 MiB Flash": [
           "-FLASH_8M-20260824-v1.29.0.uf2",
@@ -1797,10 +1800,10 @@
           "-FLASH_8M-20250415-v1.25.0.uf2",
           "-FLASH_8M-20241129-v1.24.1.uf2",
           "-FLASH_8M-20241025-v1.24.0.uf2",
-          "-FLASH_8M-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-FLASH_8M-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-FLASH_8M-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-FLASH_8M-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-FLASH_8M-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-FLASH_8M-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-FLASH_8M-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-FLASH_8M-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1824,10 +1827,10 @@
           "-20240222-v1.22.2.uf2",
           "-20240105-v1.22.1.uf2",
           "-20231227-v1.22.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1851,10 +1854,10 @@
           "-20240222-v1.22.2.uf2",
           "-20240105-v1.22.1.uf2",
           "-20231227-v1.22.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1868,10 +1871,10 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1895,10 +1898,10 @@
           "-20240222-v1.22.2.uf2",
           "-20240105-v1.22.1.uf2",
           "-20231227-v1.22.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1926,10 +1929,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1957,10 +1960,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -1978,10 +1981,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2008,10 +2011,10 @@
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2037,10 +2040,25 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
+        ]
+      }
+    },
+    {
+      "id": "W6100_EVB_PICO",
+      "name": "W6100-EVB-Pico",
+      "vendor": "WIZnet",
+      "port": "rp2",
+      "mcu": "rp2040",
+      "firmwareNameToLinkParts": {
+        "Standard": [
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2054,10 +2072,10 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2071,18 +2089,18 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "16 MiB Flash": [
           "-FLASH_16M-20260824-v1.29.0.uf2",
           "-FLASH_16M-20260406-v1.28.0.uf2",
-          "-FLASH_16M-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-FLASH_16M-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-FLASH_16M-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-FLASH_16M-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-FLASH_16M-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-FLASH_16M-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-FLASH_16M-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-FLASH_16M-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2096,10 +2114,10 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2125,10 +2143,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "2 MiB Flash": [
           "-FLASH_2M-20260824-v1.29.0.uf2",
@@ -2139,10 +2157,10 @@
           "-FLASH_2M-20250415-v1.25.0.uf2",
           "-FLASH_2M-20241129-v1.24.1.uf2",
           "-FLASH_2M-20241025-v1.24.0.uf2",
-          "-FLASH_2M-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-FLASH_2M-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-FLASH_2M-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-FLASH_2M-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-FLASH_2M-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-FLASH_2M-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-FLASH_2M-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-FLASH_2M-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "8 MiB Flash": [
           "-FLASH_8M-20260824-v1.29.0.uf2",
@@ -2153,10 +2171,10 @@
           "-FLASH_8M-20250415-v1.25.0.uf2",
           "-FLASH_8M-20241129-v1.24.1.uf2",
           "-FLASH_8M-20241025-v1.24.0.uf2",
-          "-FLASH_8M-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-FLASH_8M-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-FLASH_8M-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-FLASH_8M-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-FLASH_8M-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-FLASH_8M-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-FLASH_8M-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-FLASH_8M-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "4 MiB Flash": [
           "-FLASH_4M-20260824-v1.29.0.uf2",
@@ -2167,10 +2185,10 @@
           "-FLASH_4M-20250415-v1.25.0.uf2",
           "-FLASH_4M-20241129-v1.24.1.uf2",
           "-FLASH_4M-20241025-v1.24.0.uf2",
-          "-FLASH_4M-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-FLASH_4M-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-FLASH_4M-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-FLASH_4M-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-FLASH_4M-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-FLASH_4M-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-FLASH_4M-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-FLASH_4M-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2196,10 +2214,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2219,10 +2237,10 @@
           "-20250415-v1.25.0.uf2",
           "-20241129-v1.24.1.uf2",
           "-20241025-v1.24.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
@@ -2233,10 +2251,10 @@
           "-RISCV-20250415-v1.25.0.uf2",
           "-RISCV-20241129-v1.24.1.uf2",
           "-RISCV-20241025-v1.24.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2254,19 +2272,19 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
           "-RISCV-20251209-v1.27.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2279,17 +2297,17 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2303,18 +2321,18 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2332,10 +2350,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
@@ -2344,10 +2362,10 @@
           "-RISCV-20250911-v1.26.1.uf2",
           "-RISCV-20250809-v1.26.0.uf2",
           "-RISCV-20250415-v1.25.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2360,10 +2378,10 @@
       "firmwareNameToLinkParts": {
         "Standard": [
           "-20260824-v1.29.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2381,19 +2399,19 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
           "-RISCV-20251209-v1.27.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2411,19 +2429,19 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
           "-RISCV-20251209-v1.27.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2441,19 +2459,19 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
           "-RISCV-20251209-v1.27.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2471,19 +2489,19 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
           "-RISCV-20251209-v1.27.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2501,19 +2519,64 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC-V CPU mode": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
           "-RISCV-20251209-v1.27.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
+        ]
+      }
+    },
+    {
+      "id": "W5100S_EVB_PICO2",
+      "name": "W5100S-EVB-Pico2",
+      "vendor": "WIZnet",
+      "port": "rp2",
+      "mcu": "rp2350",
+      "firmwareNameToLinkParts": {
+        "Standard": [
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
+        ]
+      }
+    },
+    {
+      "id": "W5500_EVB_PICO2",
+      "name": "W5500-EVB-Pico2",
+      "vendor": "WIZnet",
+      "port": "rp2",
+      "mcu": "rp2350",
+      "firmwareNameToLinkParts": {
+        "Standard": [
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
+        ]
+      }
+    },
+    {
+      "id": "W6100_EVB_PICO2",
+      "name": "W6100-EVB-Pico2",
+      "vendor": "WIZnet",
+      "port": "rp2",
+      "mcu": "rp2350",
+      "firmwareNameToLinkParts": {
+        "Standard": [
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2527,18 +2590,18 @@
         "Standard": [
           "-20260824-v1.29.0.uf2",
           "-20260406-v1.28.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC V": [
           "-RISCV-20260824-v1.29.0.uf2",
           "-RISCV-20260406-v1.28.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2556,10 +2619,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "RISC V": [
           "-RISCV-20260824-v1.29.0.uf2",
@@ -2568,10 +2631,10 @@
           "-RISCV-20250911-v1.26.1.uf2",
           "-RISCV-20250809-v1.26.0.uf2",
           "-RISCV-20250415-v1.25.0.uf2",
-          "-RISCV-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-RISCV-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-RISCV-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-RISCV-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-RISCV-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-RISCV-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-RISCV-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-RISCV-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2589,10 +2652,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2620,10 +2683,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2649,10 +2712,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2670,10 +2733,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2691,10 +2754,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ],
         "Support for an external Flash chip": [
           "-SPIFLASH-20260824-v1.29.0.uf2",
@@ -2703,10 +2766,10 @@
           "-SPIFLASH-20250911-v1.26.1.uf2",
           "-SPIFLASH-20250809-v1.26.0.uf2",
           "-SPIFLASH-20250415-v1.25.0.uf2",
-          "-SPIFLASH-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-SPIFLASH-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-SPIFLASH-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-SPIFLASH-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-SPIFLASH-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-SPIFLASH-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-SPIFLASH-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-SPIFLASH-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2734,10 +2797,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2765,10 +2828,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2794,10 +2857,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2814,10 +2877,10 @@
           "-20251209-v1.27.0.uf2",
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2834,10 +2897,10 @@
           "-20251209-v1.27.0.uf2",
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2855,10 +2918,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2876,10 +2939,10 @@
           "-20250911-v1.26.1.uf2",
           "-20250809-v1.26.0.uf2",
           "-20250415-v1.25.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2905,10 +2968,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2936,10 +2999,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2964,10 +3027,10 @@
           "-20240105-v1.22.1.uf2",
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -2995,10 +3058,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -3026,10 +3089,10 @@
           "-20230426-v1.20.0.uf2",
           "-20220618-v1.19.1.uf2",
           "-20220117-v1.18.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     },
@@ -3055,10 +3118,10 @@
           "-20231227-v1.22.0.uf2",
           "-20231005-v1.21.0.uf2",
           "-20230426-v1.20.0.uf2",
-          "-20261204-v1.30.0-preview.376.gcb9c46b274.uf2",
-          "-20261203-v1.30.0-preview.365.ga6c05fd7c9.uf2",
-          "-20261126-v1.30.0-preview.334.g6991212019.uf2",
-          "-20261124-v1.30.0-preview.319.g32984f052c.uf2"
+          "-20261212-v1.30.0-preview.477.g52a96d352d.uf2",
+          "-20261209-v1.30.0-preview.439.gf232c211f7.uf2",
+          "-20261209-v1.30.0-preview.395.gced2dfa37c.uf2",
+          "-20261208-v1.30.0-preview.390.g3a103aeee5.uf2"
         ]
       }
     }
